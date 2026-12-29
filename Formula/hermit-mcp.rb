@@ -25,8 +25,8 @@ class HermitMcp < Formula
 
   desc "MCP server to inspect and patch Hermes bytecode from an MCP client"
   homepage "https://github.com/xV4L3x/hermit"
-  url "https://github.com/xV4L3x/hermit/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "4314ad15748d8c6c100d9e722b1ae42bb44abea5e02b888f322d0842510fb97f"
+  url "https://github.com/xV4L3x/hermit/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "c67c04ab6159bf0efc0b6ea18fd93720e269960f8e57b2b69173d5022f836e11"
   license "MIT"
   head "https://github.com/xV4L3x/hermit.git", branch: "main"
 
